@@ -16,9 +16,9 @@ export const navItems: NavItem[] = [
 ];
 
 export const stats: StatItem[] = [
-  { value: "10,000+", label: "Happy Customers" },
-  { value: "250+", label: "Trusted Retail Partners" },
-  { value: "99%", label: "Quality Consistency Rate" },
+  { value: "100+", label: "Happy Customers" },
+  { value: "5+", label: "Trusted Partners" },
+  { value: "99%", label: "Quality Consistency" },
 ];
 
 export const collections: CollectionItem[] = [

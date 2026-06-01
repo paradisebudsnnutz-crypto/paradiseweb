@@ -17,6 +17,11 @@ export const metadata: Metadata = {
   title: "Paradise Buds | Timeless Beauty. Crafted to Last.",
   description:
     "Premium artificial jasmine buds crafted for weddings, festivals, temple visits, and everyday elegance.",
+  icons: {
+    icon: "/image.png",
+    shortcut: "/image.png",
+    apple: "/image.png",
+  },
 };
 
 export default function RootLayout({

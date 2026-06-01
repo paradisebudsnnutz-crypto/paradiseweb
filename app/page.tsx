@@ -27,7 +27,19 @@ export default function Home() {
         }`}
       >
         <nav className="container-lux flex h-20 items-center justify-between">
-          <p className="font-semibold tracking-[0.2em] text-sm">PARADISE BUDS</p>
+          <div className="flex items-center gap-3">
+            <Image
+              src="/image.png"
+              alt="Paradise Buds logo"
+              width={44}
+              height={44}
+              className="h-11 w-11 rounded-full object-cover ring-1 ring-[var(--gold)]/40"
+            />
+            <div>
+              <p className="font-semibold tracking-[0.12em] text-sm">PARADISE BUDS</p>
+              <p className="text-[10px] text-[var(--warm-grey)]">Premium Jasmine Products</p>
+            </div>
+          </div>
           <ul className="hidden gap-6 text-sm md:flex">
             {navItems.map((item) => (
               <li key={item.href}>
@@ -52,7 +64,7 @@ export default function Home() {
             <p className="mb-3 text-sm tracking-[0.2em] text-[var(--warm-grey)]">PREMIUM TRADITION</p>
             <h1 className="text-5xl leading-tight md:text-7xl">Timeless Beauty. Crafted to Last.</h1>
             <p className="mt-5 max-w-xl text-[var(--warm-grey)]">
-              Premium artificial jasmine buds designed to preserve the elegance of tradition with unmatched realism and lasting beauty.
+              Fragrance of Paradise, Purity in Every Bud. We sell realistic and durable artificial jasmine on Meesho, trusted by 100+ happy customers and 5+ partners.
             </p>
             <div className="mt-8 flex gap-4">
               <a href="#collections" className="rounded-full bg-[var(--charcoal)] px-6 py-3 text-sm text-white">Explore Collections</a>
@@ -79,7 +91,7 @@ export default function Home() {
             <div>
               <h2 className="text-4xl md:text-5xl">Crafted With Respect For Heritage</h2>
               <p className="mt-5 text-[var(--warm-grey)]">
-                Paradise Buds blends Tamil cultural identity with modern manufacturing precision to deliver floral beauty that lasts longer, looks realistic, and feels comfortable.
+                Paradise Buds blends Tamil cultural identity with modern manufacturing precision to deliver floral beauty that lasts longer, looks realistic, and feels comfortable. Manufactured by M/S ASTA POWER Solutions Pvt Ltd.
               </p>
               <div className="mt-8 grid gap-4 sm:grid-cols-3">
                 {stats.map((stat) => (
@@ -155,7 +167,7 @@ export default function Home() {
               <blockquote key={item.name} className="rounded-2xl bg-[var(--ivory)] p-8">
                 <p className="text-lg italic">&ldquo;{item.quote}&rdquo;</p>
                 <footer className="mt-4 text-sm text-[var(--warm-grey)]">
-                  {item.name} • {item.role}
+                  {item.name} - {item.role}
                 </footer>
               </blockquote>
             ))}
@@ -166,12 +178,24 @@ export default function Home() {
       <footer id="contact" className="bg-[var(--charcoal)] py-14 text-white">
         <div className="container-lux grid gap-8 md:grid-cols-3">
           <div>
-            <p className="font-semibold tracking-[0.2em] text-sm text-[var(--gold)]">PARADISE BUDS</p>
-            <p className="mt-3 text-sm text-white/75">Luxury artificial jasmine buds inspired by Tamil tradition and made for modern elegance.</p>
+            <div className="flex items-center gap-3">
+              <Image
+                src="/image.png"
+                alt="Paradise Buds logo icon"
+                width={44}
+                height={44}
+                className="h-11 w-11 rounded-full object-cover"
+              />
+              <p className="font-semibold tracking-[0.2em] text-sm text-[var(--gold)]">PARADISE BUDS</p>
+            </div>
+            <p className="mt-3 text-sm text-white/75">Fragrance of Paradise, Purity in Every Bud.</p>
+            <p className="mt-2 text-xs text-white/60">MFD BY: M/S ASTA POWER Solutions Pvt Ltd.</p>
           </div>
           <div className="text-sm text-white/80">
-            <p>Address: Tamil Nadu, India</p>
-            <p className="mt-1">Phone: +91 90000 00000</p>
+            <p>Address: E Chambers Tower 2, Whites Road, Royapettah, Chennai - 14</p>
+            <p className="mt-1">Phone: +91 91592 64630</p>
+            <p className="mt-1">Phone: +91 95668 47100</p>
+            <p className="mt-1">Website: www.paradisebuds.com</p>
             <p className="mt-1">Hours: Mon - Sat, 9:00 AM - 7:00 PM</p>
           </div>
           <div className="text-sm">
