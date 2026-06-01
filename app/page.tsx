@@ -61,7 +61,15 @@ export default function Home() {
           </motion.div>
           <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.7 }} className="relative">
             <div className="absolute -top-8 -left-8 h-24 w-24 rounded-full bg-[var(--gold)]/20 blur-2xl" />
-            <Image src="/images/jasmine_girl.png" alt="Woman wearing premium jasmine buds" width={1100} height={1300} className="rounded-[2rem] object-cover shadow-2xl" priority />
+            <Image
+              src="/images/jasmine_girl.png"
+              alt="Woman wearing premium jasmine buds"
+              width={1100}
+              height={1300}
+              className="rounded-[2rem] object-cover shadow-2xl"
+              priority
+              loading="eager"
+            />
           </motion.div>
         </section>
 
